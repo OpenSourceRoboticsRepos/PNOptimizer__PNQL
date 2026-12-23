@@ -1,0 +1,7 @@
+.git
+.vs
+**/.vs
+**/obj
+PNQL/bin/Debug/net6.0/*.dll
+PNQL/bin/Debug/net6.0/*.exe
+PNQL/bin/Debug/net6.0/*.pdb
